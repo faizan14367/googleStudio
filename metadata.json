@@ -1,0 +1,6 @@
+{
+  "name": "Namkaran AI",
+  "description": "Indian Baby Names Dictionary, AI Generator, Kundli Builder and Horoscope Predictor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
